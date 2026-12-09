@@ -1,0 +1,39 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-09",
+  "status": "draft-independent-learning-path",
+  "name": "CTF Roadmap",
+  "language": "fa-IR",
+  "site": "https://shaiinarab.github.io/ctf-roadmap/",
+  "purpose": "Safety-first capture-the-flag learning pathway for authorized, isolated training environments.",
+  "scope": {
+    "allowed": "Organizer-owned, intentionally vulnerable labs and platforms whose rules explicitly authorize the exercise.",
+    "prohibited": [
+      "external targets without explicit authorization",
+      "real user accounts or personal data",
+      "disruption or persistence outside the lab",
+      "doxxing or targeting private individuals",
+      "malware execution outside disposable isolation"
+    ]
+  },
+  "stages": [
+    "scope-and-safety",
+    "computer-linux-network-fundamentals",
+    "ctf-method",
+    "web-security",
+    "cryptography",
+    "digital-forensics",
+    "reverse-engineering",
+    "binary-security",
+    "ethical-osint",
+    "challenge-authoring"
+  ],
+  "related_paths": [
+    "cybersecurity",
+    "networking",
+    "bootcraft",
+    "software-engineering",
+    "cyberpsychology"
+  ],
+  "hosting": "github-pages"
+}
