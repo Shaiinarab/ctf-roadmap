@@ -4,7 +4,7 @@
   "status": "draft-independent-learning-path",
   "name": "CTF Roadmap",
   "language": "fa-IR",
-  "site": "https://shaiinarab.github.io/zand-ce-roadmap-ctf/",
+  "site": "https://shaiinarab.github.io/sace-roadmap-ctf/",
   "purpose": "Safety-first capture-the-flag learning pathway for authorized, isolated training environments.",
   "scope": {
     "allowed": "Organizer-owned, intentionally vulnerable labs and platforms whose rules explicitly authorize the exercise.",
